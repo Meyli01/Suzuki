@@ -18,9 +18,13 @@ class Asesor extends Model
         'edad',
         'email',
         'id_venta',
+        'role_id'
     ] ;
     public function tipoVenta()
     {
         return $this->belongsTo(TipoVenta::class,'id_venta','id_venta');
+     }
+     public function role (){
+        return $this->belongsTo(Role::class);
      }
 }
